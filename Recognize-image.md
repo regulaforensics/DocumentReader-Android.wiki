@@ -37,7 +37,7 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
 }
 ```
 
-Handle scan results:
+[Handle scan results](https://github.com/regulaforensics/DocumentReader-Android/wiki/Handle-scan-results):
 
 ```java
 private DocumentReader.DocumentReaderCompletion completion = new DocumentReader.DocumentReaderCompletion() {
