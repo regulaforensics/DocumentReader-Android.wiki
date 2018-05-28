@@ -1,4 +1,4 @@
-After you completed scanning process you will get `DocumentReaderResults` instance. Result contains different result types: text results, graphic results, JSON results and other. If you know exactly what type of text data you will need to get (see FieldType enum description), the fastest way to get any information from `DocumentReaderResults` instance is use special functions:
+After you completed scanning process you will get `DocumentReaderResults` instance. Result contains different result types: text results, graphic results, JSON results and other. If you know exactly what type of text data you will need to get (see [FieldType enum description](https://github.com/regulaforensics/DocumentReader-Android/wiki/FieldType-description)), the fastest way to get any information from `DocumentReaderResults` instance is use special functions:
 
 ```java
 // Get full name
