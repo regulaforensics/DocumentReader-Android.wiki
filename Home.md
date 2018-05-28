@@ -13,5 +13,6 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Available Scenarios](https://github.com/regulaforensics/DocumentReader-Android/wiki/Available-Scenarios)
 * [Setup Scenario](https://github.com/regulaforensics/DocumentReader-Android/wiki/Setup-Scenario)
 * [Show Scanner](https://github.com/regulaforensics/DocumentReader-Android/wiki/Show-Scanner)
+* [Recognize image](https://github.com/regulaforensics/DocumentReader-Android/wiki/Recognize-image)
 * [Handle scan results](https://github.com/regulaforensics/DocumentReader-Android/wiki/Handle-scan-results)
 * [FieldType description](https://github.com/regulaforensics/DocumentReader-Android/wiki/FieldType-description)
