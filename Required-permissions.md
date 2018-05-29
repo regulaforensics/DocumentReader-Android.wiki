@@ -1,4 +1,4 @@
-If you want to read document from gallery, you should make sure that your app has permissions for reading external storage. Checking it using next code:
+If you want to read document from gallery, you should make sure that your app has permissions to read from external storage. You can check it using next code:
 ```java
 //checking for image browsing permissions
 if (ContextCompat.checkSelfPermission(MainActivity.this,
