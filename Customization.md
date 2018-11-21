@@ -1,4 +1,3 @@
-# Customization
 You can make some customization changes for default camera view
 
 ## Camera Frame
