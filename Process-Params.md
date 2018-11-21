@@ -1,4 +1,3 @@
-# Process Params
 ## Multipage Processing
 
 Multipage processing allows to read more than one page. Turn on/off multipage:
