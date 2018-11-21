@@ -1,5 +1,3 @@
-# Functionality
-
 ## Camera Frame
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-Android/master/screenshots/Screenshot_1_nexus5x-portrait.png)
