@@ -18,5 +18,8 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Recognize image](https://github.com/regulaforensics/DocumentReader-Android/wiki/Recognize-image)
 * [Handle scan results](https://github.com/regulaforensics/DocumentReader-Android/wiki/Handle-scan-results)  
 Setup DocumentReader:
+    * [Process Params](https://github.com/regulaforensics/DocumentReader-Android/wiki/Process-Params)
     * [Functionality](https://github.com/regulaforensics/DocumentReader-Android/wiki/Functionality)
+    * [Customization](https://github.com/regulaforensics/DocumentReader-Android/wiki/Customization)
+    * [Version](https://github.com/regulaforensics/DocumentReader-Android/wiki/Version)
 * [FieldType description](https://github.com/regulaforensics/DocumentReader-Android/wiki/FieldType-description)
