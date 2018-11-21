@@ -27,7 +27,7 @@ Defines the length (dp) of the corner side in shape mode **FrameShapeType.CORNER
 ```java
 DocumentReader.Instance().customization.cameraFrameLineLength
 ```
-Frame is cropped by camera frame. Any changes with camera frame may alter scanning process. You can change the default camera frame view, even remove it. Discover ![Functionality](here will be link) page to find out how to do it.
+Frame is cropped by camera frame. Any changes with camera frame may alter scanning process. You can change the default camera frame view, even remove it. Discover ![Functionality](https://github.com/regulaforensics/DocumentReader-Android/wiki/Functionality) page to find out how to do it.
 
 ## Hint Messages
 
