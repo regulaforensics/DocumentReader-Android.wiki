@@ -9,6 +9,7 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Requirements](https://github.com/regulaforensics/DocumentReader-Android/wiki/Requirements)
 * [How to build demo application](https://github.com/regulaforensics/DocumentReader-Android/wiki/How-to-build-demo-application)
 * [How to add DocumentReader to your project](https://github.com/regulaforensics/DocumentReader-Android/wiki/How-to-add-DocumentReader-to-your-project)
+* [Database prepare and update](https://github.com/regulaforensics/DocumentReader-Android/wiki/Database-prepare-and-update)
 * [Initialization](https://github.com/regulaforensics/DocumentReader-Android/wiki/Initialization)
 * [Required permissions](https://github.com/regulaforensics/DocumentReader-Android/wiki/Required-permissions)
 * [Available Scenarios](https://github.com/regulaforensics/DocumentReader-Android/wiki/Available-Scenarios)
