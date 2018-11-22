@@ -28,21 +28,6 @@ _Capture_ allows to take picture and process as a single frame. Show/hide _captu
 DocumentReader.Instance().functionality.showCaptureButton = true/false
 ```
 
-If set, capture button will be displayed after timeout:
-```java
-DocumentReader.Instance().functionality.showCaptureButtonAfterDelay = true/false
-```
-
-Delay in seconds after document was detected:
-```java
-DocumentReader.Instance().functionality.showCaptureButtonDelayFromDetect
-```
-
-Delay in seconds after camera was started:
-```java
-DocumentReader.Instance().functionality.showCaptureButtonDelayFromStart
-```
-
 If set, frame expanding button will be shown on video capture screen. Show/hide change frame button:
 ```java
 DocumentReader.Instance().functionality.showChangeFrameButton = true/false
