@@ -11,11 +11,6 @@ You can change the format string of displayed dates in the results. Mask example
 ```java
 DocumentReader.Instance().processParams.dateFormat = "dd-mm-yyyy"
 ```
-or
-```java
-DateFormat formatter = DateFormat.getDateInstance(3, Locale.getDefault());  
-DocumentReader.Instance().processParams.dateFormat = ((SimpleDateFormat)formatter).toLocalizedPattern().toUpperCase()
-```
 
 ## Logs
 If set, CORE logs will be written to logcat:
