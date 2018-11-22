@@ -18,5 +18,5 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Functionality](https://github.com/regulaforensics/DocumentReader-Android/wiki/Functionality)  
 * [Customization](https://github.com/regulaforensics/DocumentReader-Android/wiki/Customization)  
 * [Handle scan results](https://github.com/regulaforensics/DocumentReader-Android/wiki/Handle-scan-results)  
-* [FieldType description](https://github.com/regulaforensics/DocumentReader-Android/wiki/FieldType-description)  * [Version](https://github.com/regulaforensics/DocumentReader-Android/wiki/Version)  
-
+* [Version](https://github.com/regulaforensics/DocumentReader-Android/wiki/Version)  
+* [FieldType description](https://github.com/regulaforensics/DocumentReader-Android/wiki/FieldType-description)    
