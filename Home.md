@@ -5,7 +5,6 @@ We have provided a simple application that demonstrates the ***API*** calls you 
 
 If you have any questions, feel free to [contact us](mailto:support@regulaforensics.com).
 
-# Content
 [Requirements](https://github.com/regulaforensics/DocumentReader-Android/wiki/Requirements)  
 [How to build demo application](https://github.com/regulaforensics/DocumentReader-Android/wiki/How-to-build-demo-application)  
 [How to add DocumentReader to your project](https://github.com/regulaforensics/DocumentReader-Android/wiki/How-to-add-DocumentReader-to-your-project)  
