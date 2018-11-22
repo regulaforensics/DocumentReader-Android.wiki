@@ -38,9 +38,9 @@ Allows you to get the path to the folder of the current session. Before using th
 DocumentReader.Instance().processParams.sessionLogFolder
 ```
 
-## Default Scenario
+## Scenario
 
-Set proper scenario by default. You can find information of how to get available scenarios [here](https://github.com/regulaforensics/DocumentReader-Android/wiki/Available-Scenarios):
+Set proper scenario. You can find information of how to get available scenarios [here](https://github.com/regulaforensics/DocumentReader-Android/wiki/Available-Scenarios):
 ```java
 DocumentReader.Instance().processParams.scenario = "Barcode"
 ```
