@@ -61,3 +61,14 @@ RFID-chip reading parametrs:
 ```java
 DocumentReader.Instance().processParams.rfidScenario
 ```
+
+## Filters
+Set the list of the document ID's to process. All documents will be processed, if empty:
+```java
+DocumentReader.Instance().processParams.documentIDList = new int[]{-274257313, -2004898043}
+```
+
+If you read document which contains MRZ, all field will be extracted. If you read document with OCR, you can set the list of field types that you wish to extract, other fields will be skipped during processing.  All fields will be extracted, if the _fieldTypesFilter_ is empty:
+```java
+DocumentReader.Instance().processParams.fieldTypesFilter = new int[]{eVisualFieldType.FT_DATE_OF_EXPIRY}
+```
