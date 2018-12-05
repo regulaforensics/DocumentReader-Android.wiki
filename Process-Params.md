@@ -44,6 +44,11 @@ Set proper scenario. You can find information of how to get available scenarios 
 ```java
 DocumentReader.Instance().processParams.scenario = "Barcode"
 ```
+## Barcode Types
+Set the types of barcode that you wish to process:
+```java
+DocumentReader.Instance().processParams.doBarcodes = new String[]{BarcodeTypes.QR, BarcodeTypes.Barcode_1D}
+```
 
 ## Torch
 True when torch is not corrected to device:
