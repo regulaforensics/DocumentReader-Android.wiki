@@ -33,9 +33,9 @@ Frame is cropped by camera frame. Any changes with camera frame may alter scanni
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-Android/master/screenshots/Screenshot_3_nexus5x-portrait.png)
 
-Show/hide hint messages during video detection:
+Allows you to change the location of hint messages. For example, if you set multiplier to 0.5 and the number of pixels by vertical is equal to 800, your message will be centralized and located at 200 px from top, i.e. (800 / 2) * 0.5 = 200 px. If multiplier is equal to 1, hint messages will be centered. If multiplier is equal to zero, default location will be used:
 ```java
-DocumentReader.Instance().customization.showHintMessages = true/false
+DocumentReader.Instance().customization.statusPositionMultiplier = 0.5D
 ```
 
 ## Status Message
@@ -45,6 +45,11 @@ DocumentReader.Instance().customization.showHintMessages = true/false
 Set a status message next to the frame:
 ```java
 DocumentReader.Instance().customization.status
+```
+
+Turn on/off status message:
+```java
+DocumentReader.Instance().customization.showStatusMessages = true/false
 ```
 
 Set the text font for the status message, so-called hint message:
@@ -62,9 +67,14 @@ Hex string of main text status color:
 DocumentReader.Instance().customization.statusTextColor
 ```
 
-## Result Status
+## Result Status Message
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-Android/master/screenshots/Screenshot_4_nexus5x-portrait.png)
+
+Turn on/off result status message:
+```java
+DocumentReader.Instance().customization.showResultStatusMessages = true/false
+```
 
 Set the text font for the current status:
 ```java
@@ -100,6 +110,20 @@ If set, expecting page turn animation will be shown. Turn on/off next page anima
 DocumentReader.Instance().customization.showNextPageAnimation = true/false
 ```
 
+You can set image for help animation. If not set, default image will be used:
+```java
+DocumentReader.Instance().customization.helpAnimationImageID = R.drawable.icon
+```
+
+You can set front image for multipage animation. If not set, default image will be used:
+```java
+DocumentReader.Instance().customization.multipageAnimationFrontImage = R.drawable.icon
+```
+
+You can set back image for multipage animation. If not set, default image will be used:
+```java
+DocumentReader.Instance().customization.multipageAnimationBackImage = R.drawable.icon
+```
 
 ## Visual Elements
 
@@ -126,11 +150,16 @@ Hex string of loading indicator(s) color. You can see it if you press the captur
 DocumentReader.Instance().customization.activityIndicatorColor
 ```
 
-## Background Mask
+## Background
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-Android/master/screenshots/Screenshot_8_nexus5x-portrait.png)
 
 If set, background will be darkened around the document detection frame. Show/hide background mask:
 ```java
 DocumentReader.Instance().customization.showBackgroundMask = true/false
+```
+
+Allows to set image within [camera frame](https://github.com/regulaforensics/DocumentReader-Android/wiki/Customization#camera-frame):
+```java
+DocumentReader.Instance().customization.borderBackgroundImage = R.drawable.icon
 ```
