@@ -29,6 +29,15 @@ DocumentReader.Instance().customization.cameraFrameLineLength
 ```
 Frame is cropped by camera frame. Any changes with camera frame may alter scanning process. You can change the default camera frame view, even remove it. Discover [Functionality](https://github.com/regulaforensics/DocumentReader-Android/wiki/Functionality#camera-frame) page to find out how to do it.
 
+## Hint Messages
+
+![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-Android/master/screenshots/Screenshot_3_nexus5x-portrait.png)
+
+Allows you to change the location of the hint messages in portrait mode and the status message in landscape mode. For example, if you set multiplier to 0.5 and the number of pixels by vertical is equal to 800, your messages will be centralized and located at 200 px from top, i.e. (800 / 2) * 0.5 = 200 px. If multiplier is equal to 1, messages will be centered. If multiplier is equal to zero, default location will be used:
+```java
+DocumentReader.Instance().customization.statusPositionMultiplier = 0.5D
+```
+
 ## Status Message
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-Android/master/screenshots/Screenshot_2_nexus5x-portrait.png)
@@ -56,11 +65,6 @@ DocumentReader.Instance().customization.statusTextSize
 Hex string of main text status color:
 ```java
 DocumentReader.Instance().customization.statusTextColor
-```
-
-Allows you to change the location of the status. For example, if you set multiplier to 0.5 and the number of pixels by vertical is equal to 800, your message will be centralized and located at 200 px from top, i.e. (800 / 2) * 0.5 = 200 px. If multiplier is equal to 1, status message will be centered. If multiplier is equal to zero, default location will be used:
-```java
-DocumentReader.Instance().customization.statusPositionMultiplier = 0.5D
 ```
 
 ## Result Status Message
