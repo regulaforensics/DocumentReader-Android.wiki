@@ -1,4 +1,4 @@
-`BarcodeType` enumeration contains types of barcodes which you can process:
+`BarcodeTypes` enumeration contains types of barcodes which you can process:
 
 Constant | Description
 --- | ---
