@@ -18,7 +18,7 @@ Show/hide torch button:
 DocumentReader.Instance().functionality.showTorchButton = true/false
 ```
 
-You can close camera view manually by using **DocumentReader.Instance().stopScanner()** function. Show/hide close button:
+You can close camera view manually by using `DocumentReader.Instance().stopScanner()` function. Show/hide close button:
 ```java
 DocumentReader.Instance().functionality.showCloseButton = true/false
 ```
@@ -52,7 +52,7 @@ DocumentReader.Instance().functionality.skipFocusingFrames = true/false
 
 ## Orientation
 
-Defines orientation of activities by using one of **DocReaderOrientation** members:
+Defines orientation of activities by using one of [`DocReaderOrientation`](https://github.com/regulaforensics/DocumentReader-Android/wiki/DocReaderOrientation-description) members:
 ```java
 DocumentReader.Instance().functionality.orientation = DocReaderOrientation.PORTRAIT
 ```
