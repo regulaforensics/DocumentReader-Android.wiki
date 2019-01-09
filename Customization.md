@@ -18,12 +18,12 @@ Hex string of document bounds border color in document detected state:
 DocumentReader.Instance().customization.cameraFrameActiveColor
 ```
 
-Defines the shape of document bounds border. Use one of **FrameShapeType** members:
+Defines the shape of document bounds border. Use one of [`FrameShapeType`](https://github.com/regulaforensics/DocumentReader-Android/wiki/FrameShapeType-description) members:
 ```java
 DocumentReader.Instance().customization.cameraFrameShapeType = FrameShapeType.CORNER
 ```
 
-Defines the length (dp) of the corner side in shape mode **FrameShapeType.CORNER**:
+Defines the length (dp) of the corner side in shape mode `FrameShapeType.CORNER`:
 ```java
 DocumentReader.Instance().customization.cameraFrameLineLength
 ```
@@ -57,7 +57,7 @@ Set the text font for the status message, so-called hint message:
 DocumentReader.Instance().customization.statusTextFont
 ```
 
-Size of main text status (sp), _@IntRange(from = 4, to = 18)_:
+Size of main text status (sp):
 ```java
 DocumentReader.Instance().customization.statusTextSize
 ```
@@ -81,7 +81,7 @@ Set the text font for the current status:
 DocumentReader.Instance().customization.resultStatusTextFont
 ```
 
-Set the size of current text status (sp), _@IntRange(from = 4, to = 18)_:
+Set the size of current text status (sp):
 ```java
 DocumentReader.Instance().customization.resultStatusTextSize
 ```
