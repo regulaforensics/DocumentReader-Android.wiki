@@ -45,7 +45,7 @@ Set proper scenario. You can find information of how to get available scenarios 
 DocumentReader.Instance().processParams.scenario = "Barcode"
 ```
 ## Barcode Types
-Set the types of barcode that you wish to process:
+Set the types of [barcodes](https://github.com/regulaforensics/DocumentReader-Android/wiki/BarcodeType-description) that you wish to process:
 ```java
 DocumentReader.Instance().processParams.doBarcodes = new String[]{BarcodeTypes.QR, BarcodeTypes.Barcode_1D}
 ```
