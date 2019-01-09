@@ -4,7 +4,7 @@
 
 ```java
 //Getting current processing scenario
-String currentScenario = DocumentReader.Instance().processParams.scenario;
+String currentScenario = DocumentReader.Instance().processParams.scenario
 
 //List of available scenarios for current CORE
 DocumentReader.Instance().availableScenarios
