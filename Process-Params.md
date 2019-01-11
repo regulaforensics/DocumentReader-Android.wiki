@@ -40,12 +40,12 @@ DocumentReader.Instance().processParams.sessionLogFolder
 
 ## Scenario
 
-Set proper scenario. You can find information of how to get available scenarios [here](https://github.com/regulaforensics/DocumentReader-Android/wiki/Available-Scenarios):
+Set proper scenario. You can find information of how to get available scenarios [here](Available-Scenarios):
 ```java
 DocumentReader.Instance().processParams.scenario = "Barcode"
 ```
 ## Barcode Types
-Set the types of [barcodes](https://github.com/regulaforensics/DocumentReader-Android/wiki/BarcodeType-description) that you wish to process:
+Set the types of [barcodes](BarcodeType-description) that you wish to process:
 ```java
 DocumentReader.Instance().processParams.doBarcodes = new String[]{BarcodeTypes.QR, BarcodeTypes.Barcode_1D}
 ```
@@ -68,7 +68,7 @@ Set the list of the document ID's to process. All documents will be processed, i
 DocumentReader.Instance().processParams.documentIDList = new int[]{-274257313, -2004898043}
 ```
 
-If you read document which contains MRZ, all fields will be extracted. If you read document with OCR, you can set the list of [field types](https://github.com/regulaforensics/DocumentReader-Android/wiki/FieldType-description) that you wish to extract, other fields will be skipped during processing.  All fields will be extracted, if the _fieldTypesFilter_ is empty:
+If you read document which contains MRZ, all fields will be extracted. If you read document with OCR, you can set the list of [field types](FieldType-description) that you wish to extract, other fields will be skipped during processing.  All fields will be extracted, if the _fieldTypesFilter_ is empty:
 ```java
 DocumentReader.Instance().processParams.fieldTypesFilter = new int[]{eVisualFieldType.FT_DATE_OF_EXPIRY}
 ```
