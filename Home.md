@@ -21,10 +21,11 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Customization](https://github.com/regulaforensics/DocumentReader-Android/wiki/Customization)  
 * [Version](https://github.com/regulaforensics/DocumentReader-Android/wiki/Version)  
 * [Handle scan results](https://github.com/regulaforensics/DocumentReader-Android/wiki/Handle-scan-results)
+
+Reference:
 * Enumerations
   * [FieldType description](https://github.com/regulaforensics/DocumentReader-Android/wiki/FieldType-description)
   * [GraphicFieldType description](https://github.com/regulaforensics/DocumentReader-Android/wiki/GraphicFieldType-description)
   * [BarcodeType description](https://github.com/regulaforensics/DocumentReader-Android/wiki/BarcodeType-description)
   * [FrameShapeType description](https://github.com/regulaforensics/DocumentReader-Android/wiki/FrameShapeType-description)
   * [DocReaderOrientation description](https://github.com/regulaforensics/DocumentReader-Android/wiki/DocReaderOrientation-description)
-* [FieldType description](https://github.com/regulaforensics/DocumentReader-Android/wiki/FieldType-description)    
