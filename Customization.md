@@ -18,7 +18,7 @@ Hex string of document bounds border color in document detected state:
 DocumentReader.Instance().customization.cameraFrameActiveColor
 ```
 
-Defines the shape of document bounds border. Use one of [`FrameShapeType`](https://github.com/regulaforensics/DocumentReader-Android/wiki/FrameShapeType-description) members:
+Defines the shape of document bounds border. Use one of [`FrameShapeType`](FrameShapeType-description) members:
 ```java
 DocumentReader.Instance().customization.cameraFrameShapeType = FrameShapeType.CORNER
 ```
@@ -27,7 +27,7 @@ Defines the length (dp) of the corner side in shape mode `FrameShapeType.CORNER`
 ```java
 DocumentReader.Instance().customization.cameraFrameLineLength
 ```
-Frame is cropped by camera frame. Any changes with camera frame may alter scanning process. You can change the default camera frame view, even remove it. Discover [Functionality](https://github.com/regulaforensics/DocumentReader-Android/wiki/Functionality#camera-frame) page to find out how to do it.
+Frame is cropped by camera frame. Any changes with camera frame may alter scanning process. You can change the default camera frame view, even remove it. Discover [Functionality](Functionality#camera-frame) page to find out how to do it.
 
 ## Hint Messages
 
@@ -159,7 +159,7 @@ If set, background will be darkened around the document detection frame. Show/hi
 DocumentReader.Instance().customization.showBackgroundMask = true/false
 ```
 
-Allows to set image within [camera frame](https://github.com/regulaforensics/DocumentReader-Android/wiki/Customization#camera-frame):
+Allows to set image within [camera frame](Customization#camera-frame):
 ```java
 DocumentReader.Instance().customization.borderBackgroundImage = R.drawable.icon
 ```
