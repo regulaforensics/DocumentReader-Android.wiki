@@ -1,4 +1,4 @@
-After [Initialization](https://github.com/regulaforensics/DocumentReader-Android/wiki/Initialization) and [Setup](https://github.com/regulaforensics/DocumentReader-Android/wiki/Setup-Scenario) was finished you could start document scanning process:
+After [Initialization](Initialization) and [Setup](Setup-Scenario) was finished you could start document scanning process:
 
 ```java
 //starting video processing
