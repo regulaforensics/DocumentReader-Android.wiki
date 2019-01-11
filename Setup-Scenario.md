@@ -1,0 +1,5 @@
+You should set scenario after initialization by that way:
+
+```java
+DocumentReader.Instance().processParams.scenario = identifier
+```
