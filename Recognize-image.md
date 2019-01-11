@@ -1,6 +1,6 @@
 DocumentReader SDK is provided ability to recognize data from image.
 
-First of all, you need to [check image browsing permissions](https://github.com/regulaforensics/DocumentReader-Android/wiki/Required-permissions).
+First of all, you need to [check image browsing permissions](Required-permissions).
 
 Start Intent for getting image:
 
@@ -37,7 +37,7 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data) {
 }
 ```
 
-[Handle scan results](https://github.com/regulaforensics/DocumentReader-Android/wiki/Handle-scan-results):
+[Handle scan results](Handle-scan-results):
 
 ```java
 private DocumentReader.DocumentReaderCompletion completion = new DocumentReader.DocumentReaderCompletion() {
