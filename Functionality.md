@@ -38,6 +38,11 @@ Show/hide skip next page button:
 DocumentReader.Instance().functionality.showSkipNextPageButton = true/false
 ```
 
+Show/hide the button for switching between cameras during processing:
+```java
+DocumentReader.Instance().functionality.showCameraSwitchBtn = true/false
+```
+
 ## Detection
 
 DocumentReader will receive data from Motion Sensor and pause scanning when device is moving. Turn on/off video capture motion control:
