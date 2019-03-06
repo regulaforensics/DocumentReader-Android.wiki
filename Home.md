@@ -29,3 +29,4 @@ Reference:
   * [BarcodeType description](wiki/BarcodeType-description)
   * [FrameShapeType description](wiki/FrameShapeType-description)
   * [DocReaderOrientation description](wiki/DocReaderOrientation-description)
+  * [DocReaderFrame description](wiki/DocReaderFrame-description)
