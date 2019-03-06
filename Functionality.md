@@ -2,7 +2,7 @@
 
 ![](https://raw.githubusercontent.com/regulaforensics/DocumentReader-Android/master/screenshots/Screenshot_1_nexus5x-portrait.png)
 
-Set this setting to override default cropping frame on camera activity provided by scenario using one of [**DocReaderFrame**](wiki/DocReaderFrame-description) members:
+Set this setting to override default cropping frame on camera activity provided by scenario using one of [**DocReaderFrame**](DocReaderFrame-description) members:
 ```java
 DocumentReader.Instance().functionality.cameraFrame = DocReaderFrame.MAX
 ```
