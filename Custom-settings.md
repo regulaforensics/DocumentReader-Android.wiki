@@ -84,7 +84,7 @@ Set this setting to override default cropping frame on camera activity provided 
 DocumentReader.Instance().functionality.cameraFrame = DocReaderFrame.MAX
 ```
 
-Frame is cropped by camera frame. If you set the camera frame to full screen, CORE will crop frame by phone borders. Using this setting may lead to lower performance because of huge frame size. Any changes which are connected with camera frame alter scanning process. You can also set the [camera frame width](Customization#camera-frame).
+Frame is cropped by camera frame. If you set the camera frame to full screen, CORE will crop frame by phone borders. Using this setting may lead to lower performance because of huge frame size. Any changes which are connected with camera frame alter scanning process. You can also set the [camera frame width](#camera-frame-1).
 
 ### Buttons
 
