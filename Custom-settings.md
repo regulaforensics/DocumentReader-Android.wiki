@@ -5,14 +5,14 @@
   * [Logs](#logs)
   * [Scenario](#scenario)
   * [Barcode Types](#barcode-types)
-  * [Filters](#filters)
   * [Torch](#torch)
   * [RFID-chip](#rfid-chip)
   * [Filters](#filters)
+  * [Detection](#detection)
 * [Functionality](#functionality)
   * [Camera Frame](#camera-frame)
   * [Buttons](#buttons)
-  * [Detection](#detection)
+  * [Detection](#detection-1)
   * [Orientation](#orientation)
   * [Single Frame Capturing](#single-frame-capturing)
 * [Customization](#customization)
@@ -100,6 +100,12 @@ DocumentReader.Instance().processParams.documentIDList = new int[]{-274257313, -
 If you read document which contains MRZ, all fields will be extracted. If you read document with OCR, you can set the list of [field types](FieldType-description) that you wish to extract, other fields will be skipped during processing.  All fields will be extracted, if the _fieldTypesFilter_ is empty:
 ```java
 DocumentReader.Instance().processParams.fieldTypesFilter = new int[]{eVisualFieldType.FT_DATE_OF_EXPIRY}
+```
+
+### Detection
+If you enable this parameter, document focus check will be omitted:
+```java
+DocumentReader.Instance().processParams.disableFocusingCheck = true/false
 ```
 
 ## Functionality
