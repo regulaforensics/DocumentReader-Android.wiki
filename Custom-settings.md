@@ -1,3 +1,31 @@
+# Content
+* [Process Params](#process-params)
+  * [Multipage Processing](#multipage-processing)
+  * [Date Format](#date-format)
+  * [Logs](#logs)
+  * [Scenario](#scenario)
+  * [Barcode Types](#barcode-types)
+  * [Filters](#filters)
+  * [Torch](#torch)
+  * [RFID-chip](#rfid-chip)
+  * [Filters](#filters)
+* [Functionality](#functionality)
+  * [Camera Frame](#camera-frame)
+  * [Buttons](#buttons)
+  * [Detection](#detection)
+  * [Orientation](#orientation)
+  * [Single Frame Capturing](#single-frame-capturing)
+* [Customization](#customization)
+  * [Camera Frame](#camera-frame-1)
+  * [Status Message](#status-message)
+  * [Result Status Message](#result-status-message)
+  * [Animation](#animation)
+  * [Visual Elements](#visual-elements)
+  * [Skip Button](#skip-button)
+  * [Loading Indicator](#loading-indicator)
+  * [Background](#background)
+* [Version](#version)
+
 ## Process Params
 ### Multipage Processing
 
@@ -174,7 +202,7 @@ Defines the length (dp) of the corner side in shape mode `FrameShapeType.CORNER`
 ```java
 DocumentReader.Instance().customization.cameraFrameLineLength
 ```
-Frame is cropped by camera frame. Any changes with camera frame may alter scanning process. You can change the default camera frame view, even remove it. Discover [Functionality](Functionality#camera-frame) page to find out how to do it.
+Frame is cropped by camera frame. Any changes with camera frame may alter scanning process. You can change the default camera frame view, even remove it. Discover [Functionality](#camera-frame) page to find out how to do it.
 
 ### Status Message
 
@@ -307,7 +335,7 @@ If set, background will be darkened around the document detection frame. Show/hi
 DocumentReader.Instance().customization.showBackgroundMask = true/false
 ```
 
-Allows to set image within [camera frame](Customization#camera-frame):
+Allows to set image within [camera frame](#camera-frame-1):
 ```java
 DocumentReader.Instance().customization.borderBackgroundImage = R.drawable.icon
 ```
