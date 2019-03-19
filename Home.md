@@ -16,10 +16,7 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Available Scenarios](wiki/Available-Scenarios)    
 * [Show Scanner](wiki/Show-Scanner)  
 * [Recognize image](wiki/Recognize-image)  
-* [Process Params](wiki/Process-Params)  
-* [Functionality](wiki/Functionality)  
-* [Customization](wiki/Customization)  
-* [Version](wiki/Version)  
+* [Custom settings](wiki/Custom-settings)  
 * [Handle scan results](wiki/Handle-scan-results)
 
 Reference:
