@@ -1,4 +1,4 @@
-**Scenario** is the **main settings** for DocumentReader SDK. It controls all scanning process of Core framework. Depending on the selected scenario Core could working in different ways. You could get all available scenario **after initialization** in code:
+**Scenario** is the **main setting** for DocumentReader SDK. It controls all scanning process of Core framework. Depending on the selected scenario Core can work in different ways. You can get all available scenarios **after initialization** in code:
 
 ```java
 //getting current processing scenario
@@ -9,6 +9,6 @@ for(DocumentReaderScenario scenario: DocumentReader.Instance().availableScenario
 }
 ```
 
-Class `DocumentReaderScenario` contains two main properties:
-* **name** - name of scenarion, you should use it to set scenario for DocumentReader SDK.
-* **description** - description of scenario that describe how that scenario could be used.
+`DocumentReaderScenario` class contains two main properties:
+* **name** - name of a scenario, you should use it to set a scenario for DocumentReader SDK.
+* **description** - description of the scenario that describes how a scenario can be used.
