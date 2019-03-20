@@ -5,7 +5,6 @@
   * [Logs](#logs)
   * [Scenario](#scenario)
   * [Barcode Types](#barcode-types)
-  * [Torch](#torch)
   * [RFID-chip](#rfid-chip)
   * [Filters](#filters)
   * [Detection](#detection)
@@ -77,12 +76,6 @@ DocumentReader.Instance().processParams.scenario = "Barcode"
 Set the types of [barcodes](BarcodeType-description) that you wish to process:
 ```java
 DocumentReader.Instance().processParams.doBarcodes = new String[]{BarcodeTypes.QR, BarcodeTypes.Barcode_1D}
-```
-
-### Torch
-True when torch is not corrected to device:
-```java
-DocumentReader.Instance().processParams.torchDisabled = true/false
 ```
 
 ### RFID-chip
