@@ -85,7 +85,7 @@ DocumentReader.Instance().processParams.rfidScenario
 ```
 
 ### Filters
-Set the list of the document ID's to process. All documents will be processed, if empty:
+Set the [list of the document ID's](https://downloads.regulaforensics.com/work/SDK/doc/AllDocs/Documents%20List.xls) to process. All documents will be processed, if empty:
 ```java
 DocumentReader.Instance().processParams.documentIDList = new int[]{-274257313, -2004898043}
 ```
