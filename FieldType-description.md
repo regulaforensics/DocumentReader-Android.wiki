@@ -34,8 +34,8 @@ Constant | Description
 **FT_VISA_ID** | visa identification number
 **FT_VISA_CLASS** | visa class
 **FT_VISA_SUB_CLASS** | visa subclass
+**FT_MRZ_STRING_1** | not used
 **FT_MRZ_STRING_2** | not used
-**ft_MRZ_String2** | not used
 **FT_MRZ_STRING_3** | not used
 **FT_MRZ_TYPE** | MRZ type (ID-1 – 0, ID-2 – 1, ID-3 – 2)
 **FT_OPTIONAL_DATA** | not used
@@ -88,9 +88,9 @@ Constant | Description
 **FT_PERSONAL_NUMBER_CHECK_DIGIT** | check digit for personal number
 **FT_FINAL_CHECK_DIGIT** | final check digit (for the whole MRZ)
 **FT_PASSPORT_NUMBER_CHECK_DIGIT** | check digit for passport number (for visas)
-**FT_INVITATION_NUMBER_CHECK_DIGIT** | check digit for invitation number (forvisas)
+**FT_INVITATION_NUMBER_CHECK_DIGIT** | check digit for invitation number (for visas)
 **FT_VISA_ID_CHECK_DIGIT** | check digit for visa number
-**FT_SURNAME_AND_GIVEN_NAMES_CHECK_DIGIT** | check digit for surname and givenname(s)
+**FT_SURNAME_AND_GIVEN_NAMES_CHECK_DIGIT** | check digit for surname and given name(s)
 **FT_VISA_VALID_UNTIL_CHECK_DIGIT** | check digit for visa expiry date
 **FT_PERMIT_DL_CLASS** | permit type
 **FT_PERMIT_DATE_OF_EXPIRY** | permit expiry date
@@ -98,19 +98,19 @@ Constant | Description
 **FT_PERMIT_DATE_OF_ISSUE** | permit issue date
 **FT_PERMIT_RESTRICTION_CODE** | driving permit restriction code
 **FT_PERMIT_ENDORSED** | driving permit endorsement code
-**FT_ISSUE_TIMESTAMP** | a line used for document validation inaccordance with the database
+**FT_ISSUE_TIMESTAMP** | a line used for document validation in accordance with the database
 **FT_NUMBER_OF_DUPLICATES** | number of duplicates
 **FT_MEDICAL_INDICATOR_CODES** | medical indicator/code
-**FT_NON_RESIDENT_INDICATOR** | indicator showing that the documentholder is a non-resident
+**FT_NON_RESIDENT_INDICATOR** | indicator showing that the document holder is a non-resident
 **FT_VISA_TYPE** | visa type
-**FT_VISA_VALID_FROM** | the earliest date from which the visa isvalid
+**FT_VISA_VALID_FROM** | the earliest date from which the visa is valid
 **FT_VISA_VALID_UNTIL** | the date until which the visa is valid
-**FT_DURATION_OF_STAY** | duration of stay (in days) granted by thevisa
+**FT_DURATION_OF_STAY** | duration of stay (in days) granted by the visa
 **FT_NUMBER_OF_ENTRIES** | number of entries granted by the visa
 **FT_DAY** | day in the date
 **FT_MONTH** | month in the date
 **FT_YEAR** | year in the date
-**FT_UNIQUE_CUSTOMER_IDENTIFIER** | idendification number
+**FT_UNIQUE_CUSTOMER_IDENTIFIER** | identification number
 **FT_COMMERCIAL_VEHICLE_CODES** | commercial vehicle code
 **FT_AKA_DATE_OF_BIRTH** | also known as (date of birth)
 **FT_AKA_SOCIAL_SECURITY_NUMBER** | also known as (social security number)
@@ -122,7 +122,7 @@ Constant | Description
 **FT_MAILING_ADDRESS_CITY** | mailing address (city)
 **FT_MAILING_ADDRESS_JURISDICTION_CODE** | mailing address (jurisdiction code)
 **FT_MAILING_ADDRESS_POSTAL_CODE** | mailing address (postal code)
-**FT_AUDIT_INFORMATION** | a number which is used for driving licencevalidation
+**FT_AUDIT_INFORMATION** | a number which is used for driving licence validation
 **FT_INVENTORY_NUMBER** | inventory control number
 **FT_RACE_ETHNICITY** | race/ethnicity
 **FT_JURISDICTION_VEHICLE_CLASS** | jurisdiction vehicle class
@@ -133,11 +133,11 @@ Constant | Description
 **FT_VISA_ID_RUS** | visa ID (Russian transcription)
 **FT_FATHERS_NAME** | father’s name/patronymic
 **FT_FATHERS_NAME_RUS** | father’s name/patronymic (Russian transcription)
-**FT_SURNAME_AND_GIVEN_NAMES_RUS** | surname and given name(s) (Russiantranscription)
+**FT_SURNAME_AND_GIVEN_NAMES_RUS** | surname and given name(s) (Russian transcription)
 **FT_PLACE_OF_BIRTH_RUS** | place of birth (Russian transcription)
-**FT_AUTHORITY_RUS** | document issuing authority (Russiantranscription)
-**FT_ISSUING_STATE_CODE_NUMERIC** | numeric issuing state code in compliancewith ISO 3166-1 standard
-**FT_NATIONALITY_CODE_NUMERIC** | numeric nationality code in compliancewith ISO 3166-1 standard
+**FT_AUTHORITY_RUS** | document issuing authority (Russian transcription)
+**FT_ISSUING_STATE_CODE_NUMERIC** | numeric issuing state code in compliance with ISO 3166-1 standard
+**FT_NATIONALITY_CODE_NUMERIC** | numeric nationality code in compliance with ISO 3166-1 standard
 **FT_ENGINE_POWER** | engine power
 **FT_ENGINE_VOLUME** | engine capacity
 **FT_CHASSIS_NUMBER** | chassis number
@@ -152,8 +152,8 @@ Constant | Description
 **FT_CURRENT_DATE** | reserved for internal use
 **FT_FIELD_FROM_MRZ** | reserved for internal use
 **FT_REG_CERT_VIN** | vehicle identification number
-**FT_REG_CERT_VIN_CHECK_DIGIT** | check digit for vehicle identificationnumber
-**FT_REG_CERT_VIN_CHECKSUM** | checksum for vehicle identificationnumber
+**FT_REG_CERT_VIN_CHECK_DIGIT** | check digit for vehicle identification number
+**FT_REG_CERT_VIN_CHECKSUM** | checksum for vehicle identification number
 **FT_LINE_1_CHECK_DIGIT** | check digit for the first MRZ line
 **FT_LINE_2_CHECK_DIGIT** | check digit for the second MRZ line
 **FT_LINE_3_CHECK_DIGIT** | check digit for the third MRZ line
@@ -177,7 +177,7 @@ Constant | Description
 **FT_AKA_SURNAME_AND_GIVEN_NAMES** | also known as (surname and given names)
 **FT_TERRITORIAL_VALIDITY** | territorial validity
 **FT_MRZ_STRINGS_WITH_CORRECT_CHECK_SUMS** | MRZ with correct checksums
-**FT_DL_CDL_RESTRICTION_CODE** | commercial driving license restrictioncode
+**FT_DL_CDL_RESTRICTION_CODE** | commercial driving license restriction code
 **FT_DL_UNDER_18_DATE** | date of 18th birthday
 **FT_DL_RECORD_CREATED** | date of record creation
 **FT_DL_DUPLICATE_DATE** | date of duplicate creation
@@ -214,7 +214,7 @@ Constant | Description
 **FT_E_ID_PLACE_OF_BIRTH_CITY** | place of birth: city (eID field)
 **FT_E_ID_PLACE_OF_BIRTH_STATE** | place of birth: state (eID field)
 **FT_E_ID_PLACE_OF_BIRTH_COUNTRY** | place of birth: country (eID field)
-**FT_E_ID_PLACE_OF_BIRTH_ZIPCODE** | place of birth: zipcode (eID field)
+**FT_E_ID_PLACE_OF_BIRTH_ZIPCODE** | place of birth: zip code (eID field)
 **FT_CDL_CLASS** | commercial driving license class
 **FT_DL_UNDER_19_DATE** | date of 19th birthday
 **FT_WEIGHT_POUNDS** | weight (pounds)
@@ -235,7 +235,7 @@ Constant | Description
 **FT_SPONSOR_STATUS** | sponsor's status
 **FT_SPONSOR** | sponsor
 **FT_RELATIONSHIP** | relationship
-**FT_USCIS** | alien registrationnumber issued by theU.S. Citizenship and Immigration Service
+**FT_USCIS** | alien registration number issued by the U.S. Citizenship and Immigration Service
 **FT_CATEGORY** | category
 **FT_CONDITIONS** | conditions
 **FT_IDENTIFIER** | identifier
@@ -258,9 +258,9 @@ Constant | Description
 **FT_COURT_CODE** | code of restriction imposed by court
 **FT_CTY** | county code
 **FT_SPONSOR_SSN** | sponsor's social security number
-**FT_DO_D_NUMBER** | Department of Defense identificationnumber
+**FT_DO_D_NUMBER** | Department of Defense identification number
 **FT_MC_NOVICE_DATE** | expiry date of Motorcycle status
-**FT_DUF_NUMBER** | DUF Number (a number that is assignedto everyone who applies for residence inNorway)
+**FT_DUF_NUMBER** | DUF Number (a number that is assigned to everyone who applies for residence inNorway)
 **FT_AGY** | code of Philippine Land TransportationOffice Agency
 **FT_PNR_CODE** | passenger name record (reservation code)
 **FT_FROM_AIRPORT_CODE** | code of the airport of departure
@@ -277,8 +277,8 @@ Constant | Description
 **FT_REMAINDER_TERM** | months to expire
 **FT_ELECTRONIC_TICKET_INDICATOR** | electronic ticket indicator
 **FT_COMPARTMENT_CODE** | сompartment сode
-**FT_CHECK_IN_SEQUENCE_NUMBER** | сheck-in sequence number on a boardingpass
-**FT_AIRLINE_DESIGNATOR_OF_BOARDING_PASS_ISSUER** | code of the airline which issued theboarding pass
+**FT_CHECK_IN_SEQUENCE_NUMBER** | сheck-in sequence number on a boarding pass
+**FT_AIRLINE_DESIGNATOR_OF_BOARDING_PASS_ISSUER** | code of the airline which issued the boarding pass
 **FT_AIRLINE_NUMERIC_CODE** | numeric airline code
 **FT_TICKET_NUMBER** | ticket number
 **FT_FREQUENT_FLYER_AIRLINE_DESIGNATOR** | frequent flyer indicator
@@ -350,8 +350,8 @@ Constant | Description
 **FT_FUEL_TYPE** | fuel type
 **FT_EC_ENVIRONMENTAL_TYPE** | vehicle environmental type
 **FT_POWER_WEIGHT_RATIO** | power–to–weight ratio
-**FT_MAX_MASS_OF_TRAILER_BRAKED** | maximum weight of the trailer withoutbrakes
-**FT_MAX_MASS_OF_TRAILER_UNBRAKED** | maximum weight of the trailer withoutbrakes
+**FT_MAX_MASS_OF_TRAILER_BRAKED** | maximum weight of the trailer without brakes
+**FT_MAX_MASS_OF_TRAILER_UNBRAKED** | maximum weight of the trailer without brakes
 **FT_TRANSMISSION_TYPE** | transmission type
 **FT_TRAILER_HITCH** | trailer hitch
 **FT_ACCOMPANIED_BY** | accompanying person
@@ -372,12 +372,12 @@ Constant | Description
 **ft_License_Number** | licenсe number
 **FT_IN_TANKS** | in tanks
 **ft_Exept_In_Tanks** | except in tanks
-**ft_Fast_Track** | passenger using the Fast Track service inthe airport
+**ft_Fast_Track** | passenger using the Fast Track service in the airport
 **ft_Owner** | owner
 **ft_MRZ_Strings_ICAO_RFID** | MRZ strings from ICAO RFID
 **ft_Number_of_Card_Issuance** | the number of times a card with this number has been issued
 **ft_Number_of_Card_Issuance_Checksum** | number of card issuance checksum
-**ft_Number_of_Card_Issuance_CheckDigit** | number of card issuance checkdigit
+**ft_Number_of_Card_Issuance_CheckDigit** | number of card issuance check digit
 **ft_Century_Date_of_Birth** | century of birth
 **ft_DLClassCode_A3_From** | DL class code A3 valid from
 **ft_DLClassCode_A3_To** | DL class codeA3 valid to
@@ -392,7 +392,7 @@ Constant | Description
 **ft_DLClassCode_D2_To** | DL class code D2valid to
 **ft_DLClassCode_D2_Notes** | DL class code D2 notes
 **ft_DLClassCode_B2E_From** | DL class code B2E valid from
-**ft_DLClassCode_B2E_To** | DL class code B2Evalid to
+**ft_DLClassCode_B2E_To** | DL class code B2E valid to
 **ft_DLClassCode_B2E_Notes** | DL class code B2E notes
 **ft_DLClassCode_G_From** | DL class code G valid from
 **ft_DLClassCode_G_To** | DL class codeG valid to
@@ -401,7 +401,7 @@ Constant | Description
 **ft_DLClassCode_J_To** | DL class codeJ valid to
 **ft_DLClassCode_J_Notes** | DL class code J notes
 **ft_DLClassCode_LC_From** | DL class code LC valid from
-**ft_DLClassCode_LC_To** | DL class code LCvalid to
+**ft_DLClassCode_LC_To** | DL class code LC valid to
 **ft_DLClassCode_LC_Notes** | DL class code LC notes
 **FT_BANKCARDNUMBER** | bank card number
 **FT_BANKCARDVALIDTHRU** | bank card validity
