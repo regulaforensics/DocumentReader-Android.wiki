@@ -1,0 +1,5 @@
+Regula SDK supports localization. If any language required by your application is not supported by Regula SDK or you want to change our localized string, you can add localized strings to `strings.xml` file and allow the Regula SDK to be presented to the users in their desired system locale. To do it, you need to know the identifiers of the strings, which are available in `values.xml` file provided with the latest Regula release version. Now you can redefine every string in Regula SDK with the appropriate translated values. This way, when the user has their device's System Language set to a language supported by your application, Regula SDK will utilize the appropriate string resources.
+
+**Note**: For more information on localizing your application and best practices, please see the official Android [documentation](https://developer.android.com/guide/topics/resources/localization).
+
+`values.xml` file with all available strings you can find in project: `External Libraries -> Gradle: com.regula.documentreader:api:X.X.X@aar -> values -> values.xml`.
