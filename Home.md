@@ -5,6 +5,7 @@ We have provided a simple application that demonstrates the ***API*** calls you 
 
 If you have any questions, feel free to [contact us](mailto:support@regulaforensics.com).
 
+# Content
 * [Requirements](wiki/Requirements)  
 * [How to build demo application](wiki/How-to-build-demo-application)
 * [Core](wiki/Core)
@@ -18,6 +19,7 @@ If you have any questions, feel free to [contact us](mailto:support@regulaforens
 * [Recognize image](wiki/Recognize-image)  
 * [Custom settings](wiki/Custom-settings)  
 * [Handle scan results](wiki/Handle-scan-results)
+* [Localization](wiki/Localization)
 
 Reference:
 * Enumerations
