@@ -37,8 +37,8 @@ Parameter | Description
 **value** | Value which was obtained
 **originalValue** | Checks whether a value has been modified or not and returns the original value
 **boundRect** | Field rectangular area coordinates on the image (for document filling fields reading results `RPRM_RESULT_TYPE_VISUAL_OCR_EXTENDED`)
-**comparison** | Contains a comparison result of the field value, which is received from several zones
-**status** | Stores one of `eCheckResult` enumeration which contains identifiers determining the result of a single document security check
+**comparison** | Contains a comparison result of all values of the same text field
+**status** | Stores one of `eRPRM_FieldVerificationResult` enumeration which indicates verification result of the field
 
 ## Image Quality Group
 These parameters are presented in `ImageQualityGroup` class.
