@@ -5,4 +5,4 @@ We have provided a simple application that demonstrates the ***API*** calls you 
 
 If you have any questions, feel free to [contact us](mailto:support@regulaforensics.com).
 
-All documentation can be found here: [docs.regulaforensics.com/android](https://docs.regulaforensics.com/android).
+Regula Document Reader SDK documentation can be found here: [docs.regulaforensics.com/android](https://docs.regulaforensics.com/android).
